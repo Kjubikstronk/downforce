@@ -7,8 +7,8 @@
       "name": "Mercedes",
       "nationality": "German",
       "position": 1,
-      "points": 666,
-      "wins": 12,
+      "points": 709,
+      "wins": 13,
       "color": "#00d7b6",
       "drivers": [
         {
@@ -19,7 +19,7 @@
           "last": "Antonelli",
           "number": "12",
           "wikiTitle": "Andrea_Kimi_Antonelli",
-          "points": 402,
+          "points": 427,
           "position": 1
         },
         {
@@ -30,8 +30,8 @@
           "last": "Russell",
           "number": "63",
           "wikiTitle": "George_Russell_(racing_driver)",
-          "points": 264,
-          "position": 4
+          "points": 282,
+          "position": 3
         }
       ]
     },
@@ -40,7 +40,7 @@
       "name": "Ferrari",
       "nationality": "Italian",
       "position": 2,
-      "points": 517,
+      "points": 531,
       "wins": 2,
       "color": "#e8002d",
       "drivers": [
@@ -52,8 +52,8 @@
           "last": "Hamilton",
           "number": "44",
           "wikiTitle": "Lewis_Hamilton",
-          "points": 267,
-          "position": 3
+          "points": 275,
+          "position": 4
         },
         {
           "id": "leclerc",
@@ -63,7 +63,7 @@
           "last": "Leclerc",
           "number": "16",
           "wikiTitle": "Charles_Leclerc",
-          "points": 250,
+          "points": 256,
           "position": 6
         }
       ]
@@ -73,7 +73,7 @@
       "name": "Red Bull",
       "nationality": "Austrian",
       "position": 3,
-      "points": 440,
+      "points": 456,
       "wins": 4,
       "color": "#3671c6",
       "drivers": [
@@ -85,7 +85,7 @@
           "last": "Verstappen",
           "number": "3",
           "wikiTitle": "Max_Verstappen",
-          "points": 304,
+          "points": 316,
           "position": 2
         },
         {
@@ -96,7 +96,7 @@
           "last": "Hadjar",
           "number": "6",
           "wikiTitle": "Isack_Hadjar",
-          "points": 122,
+          "points": 126,
           "position": 8
         },
         {
@@ -107,7 +107,7 @@
           "last": "Lawson",
           "number": "30",
           "wikiTitle": "Liam_Lawson",
-          "points": 89,
+          "points": 91,
           "position": 9
         }
       ]
@@ -117,7 +117,7 @@
       "name": "McLaren",
       "nationality": "British",
       "position": 4,
-      "points": 431,
+      "points": 456,
       "wins": 3,
       "color": "#ff8000",
       "drivers": [
@@ -129,7 +129,7 @@
           "last": "Norris",
           "number": "1",
           "wikiTitle": "Lando_Norris",
-          "points": 264,
+          "points": 274,
           "position": 5
         },
         {
@@ -140,7 +140,7 @@
           "last": "Piastri",
           "number": "81",
           "wikiTitle": "Oscar_Piastri",
-          "points": 167,
+          "points": 182,
           "position": 7
         }
       ]
@@ -150,7 +150,7 @@
       "name": "RB F1 Team",
       "nationality": "Italian",
       "position": 5,
-      "points": 114,
+      "points": 116,
       "wins": 0,
       "color": "#6692ff",
       "drivers": [
@@ -271,7 +271,7 @@
       "name": "Audi",
       "nationality": "German",
       "position": 8,
-      "points": 28,
+      "points": 29,
       "wins": 0,
       "color": "#9ad11f",
       "drivers": [
@@ -283,7 +283,7 @@
           "last": "Bortoleto",
           "number": "5",
           "wikiTitle": "Gabriel_Bortoleto",
-          "points": 14,
+          "points": 15,
           "position": 14
         },
         {
@@ -586,11 +586,11 @@
     }
   ],
   "next": {
-    "round": 22,
-    "name": "Qatar Grand Prix",
-    "circuit": "Lusail International Circuit",
-    "locality": "Lusail",
-    "country": "Qatar",
-    "iso": "2026-11-29T16:00:00Z"
+    "round": 23,
+    "name": "Abu Dhabi Grand Prix",
+    "circuit": "Yas Marina Circuit",
+    "locality": "Abu Dhabi",
+    "country": "UAE",
+    "iso": "2026-12-06T13:00:00Z"
   }
 }
