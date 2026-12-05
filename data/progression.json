@@ -1012,6 +1012,52 @@
         "pos": 11,
         "pts": 0
       }
+    },
+    "23": {
+      "mercedes": {
+        "pos": 1,
+        "pts": 709
+      },
+      "ferrari": {
+        "pos": 2,
+        "pts": 531
+      },
+      "red_bull": {
+        "pos": 3,
+        "pts": 456
+      },
+      "mclaren": {
+        "pos": 4,
+        "pts": 456
+      },
+      "rb": {
+        "pos": 5,
+        "pts": 116
+      },
+      "alpine": {
+        "pos": 6,
+        "pts": 87
+      },
+      "haas": {
+        "pos": 7,
+        "pts": 31
+      },
+      "audi": {
+        "pos": 8,
+        "pts": 29
+      },
+      "williams": {
+        "pos": 9,
+        "pts": 16
+      },
+      "aston_martin": {
+        "pos": 10,
+        "pts": 7
+      },
+      "cadillac": {
+        "pos": 11,
+        "pts": 0
+      }
     }
   }
 }
