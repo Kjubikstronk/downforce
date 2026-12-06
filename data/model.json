@@ -7,7 +7,7 @@
       "name": "Mercedes",
       "nationality": "German",
       "position": 1,
-      "points": 709,
+      "points": 734,
       "wins": 13,
       "color": "#00d7b6",
       "drivers": [
@@ -19,7 +19,7 @@
           "last": "Antonelli",
           "number": "12",
           "wikiTitle": "Andrea_Kimi_Antonelli",
-          "points": 427,
+          "points": 442,
           "position": 1
         },
         {
@@ -30,7 +30,7 @@
           "last": "Russell",
           "number": "63",
           "wikiTitle": "George_Russell_(racing_driver)",
-          "points": 282,
+          "points": 292,
           "position": 3
         }
       ]
@@ -40,7 +40,7 @@
       "name": "Ferrari",
       "nationality": "Italian",
       "position": 2,
-      "points": 531,
+      "points": 545,
       "wins": 2,
       "color": "#e8002d",
       "drivers": [
@@ -52,8 +52,8 @@
           "last": "Hamilton",
           "number": "44",
           "wikiTitle": "Lewis_Hamilton",
-          "points": 275,
-          "position": 4
+          "points": 283,
+          "position": 5
         },
         {
           "id": "leclerc",
@@ -63,8 +63,41 @@
           "last": "Leclerc",
           "number": "16",
           "wikiTitle": "Charles_Leclerc",
-          "points": 256,
+          "points": 262,
           "position": 6
+        }
+      ]
+    },
+    {
+      "id": "mclaren",
+      "name": "McLaren",
+      "nationality": "British",
+      "position": 3,
+      "points": 486,
+      "wins": 3,
+      "color": "#ff8000",
+      "drivers": [
+        {
+          "id": "norris",
+          "code": "NOR",
+          "name": "Lando Norris",
+          "first": "Lando",
+          "last": "Norris",
+          "number": "1",
+          "wikiTitle": "Lando_Norris",
+          "points": 286,
+          "position": 4
+        },
+        {
+          "id": "piastri",
+          "code": "PIA",
+          "name": "Oscar Piastri",
+          "first": "Oscar",
+          "last": "Piastri",
+          "number": "81",
+          "wikiTitle": "Oscar_Piastri",
+          "points": 200,
+          "position": 7
         }
       ]
     },
@@ -72,9 +105,9 @@
       "id": "red_bull",
       "name": "Red Bull",
       "nationality": "Austrian",
-      "position": 3,
-      "points": 456,
-      "wins": 4,
+      "position": 4,
+      "points": 485,
+      "wins": 5,
       "color": "#3671c6",
       "drivers": [
         {
@@ -85,7 +118,7 @@
           "last": "Verstappen",
           "number": "3",
           "wikiTitle": "Max_Verstappen",
-          "points": 316,
+          "points": 341,
           "position": 2
         },
         {
@@ -96,7 +129,7 @@
           "last": "Hadjar",
           "number": "6",
           "wikiTitle": "Isack_Hadjar",
-          "points": 126,
+          "points": 130,
           "position": 8
         },
         {
@@ -109,39 +142,6 @@
           "wikiTitle": "Liam_Lawson",
           "points": 91,
           "position": 9
-        }
-      ]
-    },
-    {
-      "id": "mclaren",
-      "name": "McLaren",
-      "nationality": "British",
-      "position": 4,
-      "points": 456,
-      "wins": 3,
-      "color": "#ff8000",
-      "drivers": [
-        {
-          "id": "norris",
-          "code": "NOR",
-          "name": "Lando Norris",
-          "first": "Lando",
-          "last": "Norris",
-          "number": "1",
-          "wikiTitle": "Lando_Norris",
-          "points": 274,
-          "position": 5
-        },
-        {
-          "id": "piastri",
-          "code": "PIA",
-          "name": "Oscar Piastri",
-          "first": "Oscar",
-          "last": "Piastri",
-          "number": "81",
-          "wikiTitle": "Oscar_Piastri",
-          "points": 182,
-          "position": 7
         }
       ]
     },
@@ -183,7 +183,7 @@
       "name": "Alpine F1 Team",
       "nationality": "French",
       "position": 6,
-      "points": 87,
+      "points": 89,
       "wins": 0,
       "color": "#ff87bc",
       "drivers": [
@@ -195,7 +195,7 @@
           "last": "Gasly",
           "number": "10",
           "wikiTitle": "Pierre_Gasly",
-          "points": 52,
+          "points": 54,
           "position": 10
         },
         {
@@ -216,7 +216,7 @@
       "name": "Haas F1 Team",
       "nationality": "American",
       "position": 7,
-      "points": 31,
+      "points": 32,
       "wins": 0,
       "color": "#b6babd",
       "drivers": [
@@ -228,7 +228,7 @@
           "last": "Bearman",
           "number": "87",
           "wikiTitle": "Oliver_Bearman",
-          "points": 23,
+          "points": 24,
           "position": 13
         },
         {
@@ -585,12 +585,5 @@
       "iso": "2026-12-06T13:00:00Z"
     }
   ],
-  "next": {
-    "round": 23,
-    "name": "Abu Dhabi Grand Prix",
-    "circuit": "Yas Marina Circuit",
-    "locality": "Abu Dhabi",
-    "country": "UAE",
-    "iso": "2026-12-06T13:00:00Z"
-  }
+  "next": null
 }
