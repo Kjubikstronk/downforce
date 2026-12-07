@@ -7,7 +7,7 @@
       "name": "Mercedes",
       "nationality": "German",
       "position": 1,
-      "points": 734,
+      "points": 736,
       "wins": 13,
       "color": "#00d7b6",
       "drivers": [
@@ -30,7 +30,7 @@
           "last": "Russell",
           "number": "63",
           "wikiTitle": "George_Russell_(racing_driver)",
-          "points": 292,
+          "points": 294,
           "position": 3
         }
       ]
@@ -69,43 +69,10 @@
       ]
     },
     {
-      "id": "mclaren",
-      "name": "McLaren",
-      "nationality": "British",
-      "position": 3,
-      "points": 486,
-      "wins": 3,
-      "color": "#ff8000",
-      "drivers": [
-        {
-          "id": "norris",
-          "code": "NOR",
-          "name": "Lando Norris",
-          "first": "Lando",
-          "last": "Norris",
-          "number": "1",
-          "wikiTitle": "Lando_Norris",
-          "points": 286,
-          "position": 4
-        },
-        {
-          "id": "piastri",
-          "code": "PIA",
-          "name": "Oscar Piastri",
-          "first": "Oscar",
-          "last": "Piastri",
-          "number": "81",
-          "wikiTitle": "Oscar_Piastri",
-          "points": 200,
-          "position": 7
-        }
-      ]
-    },
-    {
       "id": "red_bull",
       "name": "Red Bull",
       "nationality": "Austrian",
-      "position": 4,
+      "position": 3,
       "points": 485,
       "wins": 5,
       "color": "#3671c6",
@@ -142,6 +109,39 @@
           "wikiTitle": "Liam_Lawson",
           "points": 91,
           "position": 9
+        }
+      ]
+    },
+    {
+      "id": "mclaren",
+      "name": "McLaren",
+      "nationality": "British",
+      "position": 4,
+      "points": 484,
+      "wins": 3,
+      "color": "#ff8000",
+      "drivers": [
+        {
+          "id": "norris",
+          "code": "NOR",
+          "name": "Lando Norris",
+          "first": "Lando",
+          "last": "Norris",
+          "number": "1",
+          "wikiTitle": "Lando_Norris",
+          "points": 284,
+          "position": 4
+        },
+        {
+          "id": "piastri",
+          "code": "PIA",
+          "name": "Oscar Piastri",
+          "first": "Oscar",
+          "last": "Piastri",
+          "number": "81",
+          "wikiTitle": "Oscar_Piastri",
+          "points": 200,
+          "position": 7
         }
       ]
     },
